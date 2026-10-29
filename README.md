@@ -1,0 +1,2 @@
+# resources
+CBOMFuse resources
